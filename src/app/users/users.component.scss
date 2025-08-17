@@ -1,0 +1,108 @@
+.users-container {
+  background: #18181b;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  min-height: 100vh;
+}
+.users-content {
+  max-width: 900px;
+  margin: 2.5rem auto 0 auto;
+  padding: 0 1.5rem;
+}
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+.users-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.search-input {
+  flex: 1;
+  background: #27272a;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  font-size: 1rem;
+}
+.add-user {
+  background: #27272a;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.add-user:hover {
+  background: #3f3f46;
+}
+.users-table-wrapper {
+  background: #18181b;
+  border-radius: 0.75rem;
+  border: 1px solid #27272a;
+  overflow: hidden;
+}
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.users-table th, .users-table td {
+  padding: 1rem 1.25rem;
+}
+.users-table th {
+  background: #18181b;
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 1px solid #27272a;
+  text-align: left;
+}
+.users-table tr {
+  border-bottom: 1px solid #27272a;
+}
+.users-table tr:last-child {
+  border-bottom: none;
+}
+.role-btn {
+  background: #27272a;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  display: inline-block;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 2rem 0 1rem 0;
+}
+.pagination button {
+  background: #27272a;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pagination button.active, .pagination button:hover:not(:disabled) {
+  background: #3f3f46;
+}
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

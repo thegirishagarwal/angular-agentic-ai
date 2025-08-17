@@ -1,0 +1,19 @@
+
+<section class="agent-window">
+  <section class="chat-history" #chatHistoryContainer>
+      @for(message of messageHistory(); track message){
+      <pre class="{{ message.sender }}-message">{{ message.text }}</pre>
+      }
+  </section>
+  <div class="control-sections">
+    <textarea
+      rows="3"
+      placeholder="Ask the shopping helper a question"
+      id="user-question"
+      class="chat-input"
+      #questionInput
+      (keyup.enter)="submitMessage(questionInput)"
+    ></textarea>
+    <button class="submit-btn" (click)="submitMessage(questionInput)">Send</button>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+[debug] [2025-08-16T11:38:35.687Z] ----------------------------------------------------------------------
+[debug] [2025-08-16T11:38:35.694Z] Command:       C:\Users\GirishAgarwal\AppData\Local\Volta\tools\image\node\22.18.0\node.exe C:\Users\GirishAgarwal\AppData\Local\Volta\tools\image\node\22.18.0\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2025-08-16T11:38:35.695Z] CLI Version:   14.12.1
+[debug] [2025-08-16T11:38:35.696Z] Platform:      win32
+[debug] [2025-08-16T11:38:35.696Z] Node Version:  v22.18.0
+[debug] [2025-08-16T11:38:35.697Z] Time:          Sat Aug 16 2025 17:08:35 GMT+0530 (India Standard Time)
+[debug] [2025-08-16T11:38:35.697Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-16T11:38:35.700Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[debug] [2025-08-16T11:38:36.759Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-08-16T11:38:36.760Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}

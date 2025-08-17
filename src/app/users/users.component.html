@@ -1,0 +1,39 @@
+<div class="users-container">
+  <div class="users-content">
+    <h2>Users</h2>
+    <div class="users-actions">
+      <input type="text" placeholder="Search users" class="search-input" #searchInput (keyup)="searchUser.set(searchInput?.value || '')" />
+      <button class="add-user">Add user</button>
+    </div>
+    <div class="users-table-wrapper">
+      <table class="users-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (user of filteredUsers(); track user.name) {
+            <tr>
+              <td>{{ user.name }}</td>
+              <td>{{ user.email }}</td>
+              <td><span class="role-btn">{{ user.role }}</span></td>
+              <td>
+                <a href="javascript:;" (click)="onDeleteUser(user.id)">Delete</a>
+              </td>
+            </tr>
+          }
+
+          @if (filteredUsers().length === 0) {
+            <tr>
+              <td colspan="4" class="text-center">No user(s) found.</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
